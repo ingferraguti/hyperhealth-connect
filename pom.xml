@@ -43,7 +43,7 @@
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     <project.build.outputTimestamp>2026-09-07T00:00:00Z</project.build.outputTimestamp>
     <spring-boot.version>4.1.1</spring-boot.version>
-    <tomcat.version>11.0.25</tomcat.version>
+    <tomcat.version>11.0.29</tomcat.version>
     <camel.version>4.22.0</camel.version>
     <flyway.version>13.5.0</flyway.version>
     <jackson.annotations.version>2.22</jackson.annotations.version>
